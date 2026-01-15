@@ -1,0 +1,21 @@
+# depslib dependency file v1.0
+1768503170 source:c:\users\joel\desktop\piedrapapeltijeracpp\main.cpp
+	<iostream>
+	<cstdlib>
+	<ctime>
+	"funciones.h"
+	"player.h"
+
+1768405313 source:c:\users\joel\desktop\piedrapapeltijeracpp\funciones.cpp
+	<iostream>
+	<ctime>
+	<cstdlib>
+	"funciones.h"
+	"player.h"
+	<cstring>
+
+1768405501 c:\users\joel\desktop\piedrapapeltijeracpp\funciones.h
+	"player.h"
+
+1768402088 c:\users\joel\desktop\piedrapapeltijeracpp\player.h
+
