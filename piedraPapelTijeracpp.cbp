@@ -32,8 +32,10 @@
 			<Add option="-Wall" />
 			<Add option="-fexceptions" />
 		</Compiler>
-		<Unit filename="funciones.cpp" />
-		<Unit filename="funciones.h" />
+		<Unit filename="functionGame.cpp" />
+		<Unit filename="functionGame.h" />
+		<Unit filename="game.cpp" />
+		<Unit filename="game.h" />
 		<Unit filename="main.cpp" />
 		<Unit filename="player.h" />
 		<Unit filename="rlutil.h" />

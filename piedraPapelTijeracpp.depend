@@ -1,12 +1,15 @@
 # depslib dependency file v1.0
-1768503170 source:c:\users\joel\desktop\piedrapapeltijeracpp\main.cpp
+1769023118 source:c:\users\joel\desktop\piedrapapeltijeracpp\main.cpp
 	<iostream>
 	<cstdlib>
 	<ctime>
-	"funciones.h"
+	"rlutil.h"
+	"game.h"
+	"functionGame.h"
 	"player.h"
+	<clocale>
 
-1768405313 source:c:\users\joel\desktop\piedrapapeltijeracpp\funciones.cpp
+1768519168 source:c:\users\joel\desktop\piedrapapeltijeracpp\funciones.cpp
 	<iostream>
 	<ctime>
 	<cstdlib>
@@ -14,8 +17,46 @@
 	"player.h"
 	<cstring>
 
-1768405501 c:\users\joel\desktop\piedrapapeltijeracpp\funciones.h
+1768517762 c:\users\joel\desktop\piedrapapeltijeracpp\funciones.h
 	"player.h"
 
 1768402088 c:\users\joel\desktop\piedrapapeltijeracpp\player.h
+
+1768398050 c:\users\joel\desktop\piedrapapeltijeracpp\rlutil.h
+	<iostream>
+	<string>
+	<cstdio>
+	<stdio.h>
+	<string.h>
+	<windows.h>
+	<conio.h>
+	<termios.h>
+	<unistd.h>
+	<sys/ioctl.h>
+	<sys/types.h>
+	<sys/time.h>
+
+1768948383 source:c:\users\joel\desktop\piedrapapeltijeracpp\functiongame.cpp
+	<iostream>
+	"game.h"
+	"rlutil.h"
+
+1768746820 c:\users\joel\desktop\piedrapapeltijeracpp\game.h
+	"player.h"
+
+1768949724 source:c:\users\joel\desktop\piedrapapeltijeracpp\game.cpp
+	<iostream>
+	<ctime>
+	<cstdlib>
+	"game.h"
+	"functionGame.h"
+	"player.h"
+	<cstring>
+	<windows.h>
+
+1768947922 c:\users\joel\desktop\piedrapapeltijeracpp\functiongame.h
+	<iostream>
+	"player.h"
+	"game.h"
+	"rlutil.h"
 
